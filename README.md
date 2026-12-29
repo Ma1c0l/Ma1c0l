@@ -17,6 +17,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=ma1c0l&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
+<br />
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=ma1c0l&theme=github-dark&mode=dark" alt="Michele Cancedda's GitHub Trophies" />
 </p>
