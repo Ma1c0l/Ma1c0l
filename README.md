@@ -10,9 +10,9 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ma1c0l"><img src="https://www.gitskins.com/api/section/stats?username=ma1c0l&theme=github-dark&mode=dark" alt="ma1c0l's GitHub Stats" width="100%" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ma1c0l"><img src="https://www.gitskins.com/api/section/stats?username=ma1c0l&theme=github-dark&mode=dark" alt="ma1c0l's GitHub Stats" width="80%" /></a>
   <br />
-  <img src="https://streak-stats.demolab.com/?user=ma1c0l&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ma1c0l's GitHub Streak" width="100%" />
+  <img src="https://streak-stats.demolab.com/?user=ma1c0l&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ma1c0l's GitHub Streak" width="80%" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
   <img src="https://www.gitskins.com/api/section/stats?username=ma1c0l&theme=github-dark&mode=dark" alt="Michele Cancedda's GitHub Trophies" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ma1c0l&theme=github-dark&mode=dark" alt="ma1c0l's Activity Graph" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ma1c0l&theme=github-dark&mode=dark" alt="ma1c0l's Activity Graph" width="80%" />
 </p>
 
 ## 🛠️ Languages & Tools
