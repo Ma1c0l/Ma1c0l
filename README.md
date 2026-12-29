@@ -55,7 +55,7 @@
   <a href="mailto:michelecancedda0710@gmail.com">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
   </a>
-  <a href="https://www.instagram.com/TUO_USERNAME/" target="_blank">
+  <a href="https://www.instagram.com/m_a_1_c_0_l/" target="_blank">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Instagram.svg" alt="Instagram" width="40" height="40" style="margin: 0 8px;"/>
   </a>
 </p>
@@ -65,9 +65,5 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ma1c0l&theme=github-dark&mode=dark" />
   <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ma1c0l&theme=github-dark&mode=dark" />
 </picture>
-
-<div align="center">
-  <!---->
-</div>
 
 <p align="center"><sub>Michele Cancedda · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ma1c0l">GitSkins</a></sub></p>
